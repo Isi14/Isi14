@@ -1,4 +1,4 @@
-Hi, I'm Isidahome Osagie 👋
+Hi, I'm Isidahome Osagie Okupa
 
 Computer Science Graduate | Software Developer
 
