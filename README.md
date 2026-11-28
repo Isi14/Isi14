@@ -1,7 +1,6 @@
 Hi, I'm Isidahome Osagie Okupa
 
-First-Class Computer Science Graduate | Aspiring Software Engineer
-
+First-Class Computer Science Graduate | Software Engineer
 I am a Computer Science graduate of Benson Idahosa University with a 4.74/5.00 CGPA. I enjoy understanding how software works, solving practical problems and building applications that make everyday processes easier.
 
 My current focus is strengthening my software engineering foundations, especially backend and full-stack web development.
