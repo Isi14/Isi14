@@ -1,41 +1,49 @@
 Hi, I'm Isidahome Osagie Okupa
 
-Computer Science Graduate | Software Developer
+First-Class Computer Science Graduate | Aspiring Software Engineer
 
-I'm a First-Class Computer Science graduate (4.74/5.00 CGPA) interested in building practical software solutions and developing my expertise in Software Engineering.
+I am a Computer Science graduate of Benson Idahosa University with a 4.74/5.00 CGPA. I enjoy understanding how software works, solving practical problems and building applications that make everyday processes easier.
 
-I enjoy learning how technology works, solving problems through code, and building applications that address real-world needs.
+My current focus is strengthening my software engineering foundations, especially backend and full-stack web development.
 
-Areas of Interest
+Technical Interests
 
 - Software Engineering
-- Backend Development
-- Web Application Development
-- Privacy and Information Security
+- Backend and API Development
+- Full-Stack Web Applications
+- Cybersecurity and Privacy
+- Multimedia Applications
 
 Technologies & Tools
 
 - Languages: Python, JavaScript
 - Backend: Django, Django REST Framework
 - Frontend: React, Vite
-- Applications: Streamlit
-- Tools: Git, GitHub, VS Code, Figma, Canva
+- Application Development: Streamlit
+- Tools: Git, GitHub, VS Code
+- Design and Media: Figma, Canva, CapCut
 
-Featured Project
+Featured Projects
 
-Isi Media
+1. Electronic Logbook System
 
-A Python-based multimedia application built with Streamlit, Pillow and OpenCV for image and video viewing and basic image processing.
+A full-stack SIWES logbook management application built with Django REST Framework and React. It supports student logbook activities and supervisor review workflows.
 
-"View Project" (https://github.com/Isi14/isi-media-demo)
+"View Source Code" (https://github.com/Isi14/Isi_project)
+
+2. Isi Media
+
+A Python and Streamlit multimedia application demonstrating basic image and video viewing and image-processing functionality.
+
+"View Source Code" (https://github.com/Isi14/isi-media-demo)
 
 Currently Focused On
 
-- Strengthening my software engineering foundations.
-- Improving my backend development skills.
+- Improving my Python, Django and React skills.
+- Writing maintainable and well-tested code.
 - Building practical software projects.
-- Exploring privacy and security.
+- Developing my software engineering and application security foundations.
 
-Connect With Me
+Connect
 
 - GitHub: https://github.com/Isi14
