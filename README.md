@@ -44,6 +44,8 @@ Currently Focused On
 - Building practical software projects.
 - Developing my software engineering and application security foundations.
 
-Connect
+Connect With Me
 
-- GitHub: https://github.com/Isi14
+- Email: "isidahomealoayeokupa@gmail.com" (mailto:isidahomealoayeokupa@gmail.com)
+- LinkedIn: "Isidahome Osagie Okupa" (https://www.linkedin.com/in/isidahome/)
+- GitHub: "Isi14" (https://github.com/Isi14)
